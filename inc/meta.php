@@ -13,7 +13,7 @@
 defined( 'ABSPATH' ) || exit;
 
 add_action( 'wp_head', static function () {
-	if ( defined( 'WPSEO_VERSION' ) || defined( 'RANK_MATH_VERSION' ) || defined( 'AIOSEO_VERSION' ) || defined( 'SEOPRESS_VERSION' ) ) {
+	if ( defined( 'WPSEO_VERSION' ) || defined( 'RANK_MATH_VERSION' ) || defined( 'AIOSEO_VERSION' ) || defined( 'SEOPRESS_VERSION' ) || defined( 'DRIFT_SEO_VERSION' ) ) {
 		return;
 	}
 
