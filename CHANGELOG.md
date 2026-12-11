@@ -3,7 +3,7 @@
 All notable changes to this theme are documented here.
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [SemVer](https://semver.org/).
 
-## [Unreleased]
+## [1.18.4] - 2026-12-11
 
 ### Fixed
 - **Meta tags:** the theme's description and Open Graph tags are left out when Drift: SEO is active, as they already are for Yoast, Rank Math, AIOSEO and SEOPress.
