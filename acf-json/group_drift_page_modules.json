@@ -2669,6 +2669,33 @@
                             "parent_layout": "layout_drift_pricing"
                         },
                         {
+                            "key": "field_drift_pricing_columns",
+                            "label": "Columns",
+                            "name": "columns",
+                            "aria_label": "",
+                            "type": "select",
+                            "instructions": "Auto fits as many plans per row as there is room for. 3 columns always shows three per row on screens wider than a tablet.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "choices": {
+                                "auto": "Auto",
+                                "3": "3 columns"
+                            },
+                            "default_value": "auto",
+                            "return_format": "value",
+                            "multiple": 0,
+                            "allow_null": 0,
+                            "ui": 0,
+                            "ajax": 0,
+                            "placeholder": "",
+                            "parent_layout": "layout_drift_pricing"
+                        },
+                        {
                             "key": "field_drift_pricing_plans",
                             "label": "Plans",
                             "name": "plans",
@@ -4884,5 +4911,5 @@
     "active": true,
     "description": "Flexible content page builder for Pages and Apps. Templates: modules/{layout}/module.php.",
     "show_in_rest": 0,
-    "modified": 1795691506
+    "modified": 1797405758
 }

@@ -1,5 +1,6 @@
 /* Module: Pricing table — plan cards; the highlighted plan is black. */
 .pricing__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: clamp(1rem, 2vw, 1.5rem); align-items: stretch; }
+@media (min-width: 961px) { .pricing__grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .plan { display: flex; flex-direction: column; padding: clamp(1.5rem, 2.5vw, 2.25rem); background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
 .plan__badge { align-self: flex-start; margin: 0 0 1.25rem; padding: 0.35em 0.9em; border-radius: 999px; background: var(--app); color: var(--black); font-family: var(--font-primary); font-weight: 500; font-size: 0.75rem; letter-spacing: 0.04em; }
 .plan__name { margin: 0 0 1rem; font-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem); }

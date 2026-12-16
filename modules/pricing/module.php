@@ -18,6 +18,8 @@ $eyebrow = (string) get_sub_field( 'eyebrow' );
 $heading = (string) get_sub_field( 'heading' );
 $lead    = (string) get_sub_field( 'lead' );
 $note    = (string) get_sub_field( 'note' );
+// Auto fits plans to the width; 3 fixes three per row above tablet width.
+$columns = '3' === (string) get_sub_field( 'columns' ) ? '3' : 'auto';
 ?>
 <section<?php drift_section_id(); ?> class="section pricing" style="<?php echo drift_accent_style( (string) get_sub_field( 'accent_suite' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Escaped in helper. ?>">
 	<div class="wrap">
@@ -28,7 +30,7 @@ $note    = (string) get_sub_field( 'note' );
 				<?php if ( $lead ) : ?><p class="lead"><?php echo esc_html( $lead ); ?></p><?php endif; ?>
 			</header>
 		<?php endif; ?>
-		<div class="pricing__grid">
+		<div class="pricing__grid pricing__grid--<?php echo esc_attr( $columns ); ?>">
 			<?php
 			foreach ( $plans as $plan ) :
 				$featured = ! empty( $plan['featured'] );
