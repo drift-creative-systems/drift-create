@@ -3,6 +3,14 @@
 All notable changes to this theme are documented here.
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [SemVer](https://semver.org/).
 
+## [1.19.0] - 2026-12-16
+
+### Added
+- **Pricing table:** a Columns option. Auto (default) fits plans to the available width as before; 3 columns fixes three plans per row above 960px. Tablet and mobile are unchanged.
+
+### Changed
+- **Anchor links** jump straight to their section. Smooth scrolling is removed because its slow start felt like a pause after the click.
+
 ## [1.18.4] - 2026-12-11
 
 ### Fixed
