@@ -178,7 +178,7 @@ Two-column modules use `minmax(0, Xfr)` grids with a `clamp(2rem, 6vw, 5rem)` ga
 
 - Hover transitions 0.2–0.3s; cards lift `translateY(-3px)`.
 - Flow illustration loops on a 3.2s cycle (`glow`, `pulse`, `arrive`).
-- `prefers-reduced-motion: reduce` turns off all animation and transitions and smooth scrolling. (The `!important` here is intentional, the standard reduced-motion override.)
+- `prefers-reduced-motion: reduce` turns off all animations and transitions. (The `!important` here is intentional, the standard reduced-motion override.)
 
 ---
 
